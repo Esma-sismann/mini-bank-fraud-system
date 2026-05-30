@@ -1,0 +1,22 @@
+# 🏦 Terminal Tabanlı Mini Banka ve Dolandırıcılık Analizi Sistemi
+
+Bu proje, Nesne Yönelimli Programlama (OOP) prensipleri kullanılarak geliştirilmiş, terminal üzerinde çalışan bir banka simülasyonu ve gerçek zamanlı şüpheli işlem (Fraud) tespit sistemidir.
+
+## 🚀 Özellikler
+* **Kullanıcı Yönetimi:** Kayıt olma, güvenli giriş ve 3 hatalı denemede hesap kilitleme (Bloke).
+* **Hesap Yönetimi:** Bakiye sorgulama, para yatırma, para çekme ve hesaplar arası havale/eft.
+* **Veri Yönetimi:** Verilerin `.txt` dosyalarında kalıcı olarak saklanması ve dinamik ID üretimi.
+* **Dolandırıcılık (Fraud) Analitiği:**
+  * 50.000 TL üzeri tek seferde yüksek transfer kontrolü.
+  * Mevcut bakiyenin %80'inden fazlasını tek seferde gönderme kontrolü.
+  * Üst üste 3 kez aynı hesaba transfer yapıldığında sahtekarlık uyarısı tetikleme.
+
+## 📁 Klasör Yapısı
+```text
+mini_bank_system/
+├── main.py
+├── models.py
+├── bank.py
+├── fraud.py
+├── file_manager.py
+└── .gitignore

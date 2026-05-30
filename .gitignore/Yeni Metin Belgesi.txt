@@ -1,0 +1,4 @@
+# Yerel test verilerini ve logları GitHub'a gönderme
+data/
+__pycache__/
+*.pyc
